@@ -70,7 +70,7 @@ python app.py
 ```
 🔗 Open `http://127.0.0.1:8000/` in your browser to access the web application.
 ```bash
-git clone https://github.com/SachinAnthony1422/Real-Time-Social-Media-Analytics-Pipeline-Building-a-Robust-Data-Processing-Framework.git
+git clone https://github.com/student-zubair/Real-Time-Social-Media-Analytics-Pipeline-Building-a-Robust-Data-Processing-Framework.git
 cd Real-Time-Social-Media-Analytics-Pipeline-Building-a-Robust-Data-Processing-Framework
 ```
 #### 2️⃣ Install Dependencies
