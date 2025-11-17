@@ -59,7 +59,7 @@ The dataset includes various features such as:
 ### 🛠 Installation and Setup
 ```bash
 # 1️⃣ Clone the Repository
-git clone https://github.com/SachinAnthony1422/Real-Time-Social-Media-Analytics-Pipeline-Building-a-Robust-Data-Processing-Framework.git
+git clone https://github.com/student-zubair/Real-Time-Social-Media-Analytics-Pipeline-Building-a-Robust-Data-Processing-Framework.git
 cd Real-Time-Social-Media-Analytics-Pipeline-Building-a-Robust-Data-Processing-Framework
 
 # 2️⃣ Install Dependencies
